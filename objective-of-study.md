@@ -5,16 +5,19 @@ The study will also explore how the port influenced the development of surroundi
 
 Questions:
 1.Which navigation company operated in the port what was its frequency of activity and the nature?
+
 nationality of the navigation company
 nature of activity
 base of operation
 
 2.Which nationality of passengers visited the port the most and to what purpose?
+
 nationality
 purpose of stay in Beirut
 length of stay
 
 3.Which type of cargos were the most exported or imported trough Beirut port? who exported/imported and by wat frequency?
+
 type of the cargo
 volume of cargo
 frequency of importation or exportation 
@@ -22,6 +25,7 @@ nationality of the exporter/importer
 
 
 4.How was the Beirut pot connected to the region?
+
 railroads: location, years of inauguration, years of operation
 road network: location, years of inauguration, years of operation
 airport: location, years of inauguration, years of operation
